@@ -1,0 +1,11 @@
+[Unit]
+Description=Auto_apply_jobs Autonomous Recruitment Manager 5-Minute Execution Cadence
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=5min
+Persistent=true
+Unit=recruitment-worker.service
+
+[Install]
+WantedBy=timers.target

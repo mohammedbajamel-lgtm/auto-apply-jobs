@@ -1,0 +1,16 @@
+[Unit]
+Description=Auto_apply_jobs Recruitment Manager Dashboard (FastAPI + SaaS SPA)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/agy/Projects/job_auto_auto_applying
+ExecStart=/home/agy/Projects/job_auto_auto_applying/.venv/bin/uvicorn recruitment_manager.api.app:app --host 127.0.0.1 --port 8780 --log-level info
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+Environment=LD_LIBRARY_PATH=/home/agy/.local/share/auto-apply-jobs/browser-libs/usr/lib/x86_64-linux-gnu:/home/agy/.local/share/auto-apply-jobs/browser-libs/lib/x86_64-linux-gnu
+Environment=FONTCONFIG_FILE=/home/agy/.local/share/auto-apply-jobs/browser-libs/etc/fonts/fonts.conf
+
+[Install]
+WantedBy=default.target

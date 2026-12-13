@@ -1,0 +1,9 @@
+[Unit]
+Description=Auto_apply_jobs Daily Executive Recruitment Report (20:00 MYT / 12:00 UTC)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/agy/Projects/job_auto_auto_applying
+ExecStart=/home/agy/Projects/job_auto_auto_applying/.venv/bin/python -m recruitment_manager.worker daily-report
+Environment=PYTHONUNBUFFERED=1

@@ -1,0 +1,10 @@
+[Unit]
+Description=Auto_apply_jobs Daily 20:00 Malaysia Time (12:00 UTC) Executive Report Timer
+
+[Timer]
+OnCalendar=*-*-* 12:00:00 UTC
+Persistent=true
+Unit=recruitment-daily-report.service
+
+[Install]
+WantedBy=timers.target

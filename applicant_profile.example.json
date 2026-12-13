@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "full_name": "Alex Rivera",
+  "headline": "Cloud Security Engineer | AWS Certified | DevSecOps",
+  "nationality": "Your Nationality",
+  "current_location": "Your City, Country",
+  "target_regions": ["Remote", "Europe", "GCC", "APAC"],
+  "contact": {
+    "email": "your-email@gmail.com",
+    "phone": "+1 000 000 0000",
+    "linkedin_url": "https://www.linkedin.com/in/your-profile/",
+    "github_url": "https://github.com/your-username"
+  },
+  "work_authorization": {
+    "visa_sponsorship_required_eu": true,
+    "visa_sponsorship_required_gcc": true,
+    "remote_worldwide_eligible": true
+  }
+}

@@ -1,0 +1,12 @@
+[Unit]
+Description=Auto_apply_jobs Autonomous Recruitment Manager Worker Cycle (60/20/15/5 Allocation)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/agy/Projects/job_auto_auto_applying
+ExecStart=/home/agy/Projects/job_auto_auto_applying/.venv/bin/python -m recruitment_manager.worker tick --max-prepare 12 --max-submit 10
+Environment=PYTHONUNBUFFERED=1
+Environment=LD_LIBRARY_PATH=/home/agy/.local/share/auto-apply-jobs/browser-libs/usr/lib/x86_64-linux-gnu:/home/agy/.local/share/auto-apply-jobs/browser-libs/lib/x86_64-linux-gnu
+Environment=FONTCONFIG_FILE=/home/agy/.local/share/auto-apply-jobs/browser-libs/etc/fonts/fonts.conf
+Nice=10
